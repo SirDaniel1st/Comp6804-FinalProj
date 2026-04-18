@@ -186,7 +186,12 @@ def travel_features(
         return {'days_since_last_match': 30, 'travelled_last_match': 0}
     last = hist.iloc[-1]
     days = (match_date - last['date']).days
-    travelled = 0 if last.get('city', '') == match_city else 1
+    
+    last_city = last.get('city', '')
+    if pd.isna(last_city): last_city = ''
+    curr_city = '' if pd.isna(match_city) else match_city
+    
+    travelled = 0 if last_city == curr_city else 1
     return {
         'days_since_last_match': int(days),
         'travelled_last_match': int(travelled),

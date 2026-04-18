@@ -1,0 +1,97 @@
+match_id,date,team_1,team_2,winner,prematch_p_team_1_wins,team_1_won,best_model
+1369558,2023-08-16,Jamaica Tallawahs,St Lucia Kings,Jamaica Tallawahs,0.4207931480324894,1,MLP
+1369559,2023-08-17,St Lucia Kings,Barbados Royals,St Lucia Kings,0.6241331605330835,1,MLP
+1369564,2023-08-23,St Kitts and Nevis Patriots,Jamaica Tallawahs,Jamaica Tallawahs,0.2568144002207801,0,MLP
+1369565,2023-08-24,Guyana Amazon Warriors,St Kitts and Nevis Patriots,Guyana Amazon Warriors,0.3745610129431748,1,MLP
+1369566,2023-08-26,St Lucia Kings,Trinbago Knight Riders,St Lucia Kings,0.5129063692850383,1,MLP
+1369567,2023-08-26,St Kitts and Nevis Patriots,Barbados Royals,Barbados Royals,0.4947806947531744,0,MLP
+1369568,2023-08-27,Guyana Amazon Warriors,Jamaica Tallawahs,Guyana Amazon Warriors,0.41030291649959,1,MLP
+1369569,2023-08-27,St Kitts and Nevis Patriots,Trinbago Knight Riders,Trinbago Knight Riders,0.5099548443547381,0,MLP
+1369570,2023-08-30,Trinbago Knight Riders,Barbados Royals,Trinbago Knight Riders,0.6165623969348649,1,MLP
+1369571,2023-08-31,Jamaica Tallawahs,Barbados Royals,Barbados Royals,0.5746325423448154,0,MLP
+1369572,2023-09-02,Guyana Amazon Warriors,St Kitts and Nevis Patriots,Guyana Amazon Warriors,0.6720475053685208,1,MLP
+1369573,2023-09-02,St Lucia Kings,Barbados Royals,St Lucia Kings,0.5782802680183389,1,MLP
+1369574,2023-09-03,Trinbago Knight Riders,Jamaica Tallawahs,Trinbago Knight Riders,0.4101353913539636,1,MLP
+1369575,2023-09-03,St Kitts and Nevis Patriots,Barbados Royals,Barbados Royals,0.4063408594602994,0,MLP
+1369576,2023-09-05,Trinbago Knight Riders,Guyana Amazon Warriors,Guyana Amazon Warriors,0.28724438287415666,0,MLP
+1369577,2023-09-06,Trinbago Knight Riders,Barbados Royals,Trinbago Knight Riders,0.4782946914599876,1,MLP
+1369578,2023-09-09,St Lucia Kings,St Kitts and Nevis Patriots,St Kitts and Nevis Patriots,0.19073572059198832,0,MLP
+1369579,2023-09-09,Jamaica Tallawahs,Trinbago Knight Riders,Trinbago Knight Riders,0.3068084431898915,0,MLP
+1369580,2023-09-10,Guyana Amazon Warriors,Barbados Royals,Guyana Amazon Warriors,0.3808581041295547,1,MLP
+1369581,2023-09-10,St Lucia Kings,Trinbago Knight Riders,Trinbago Knight Riders,0.17455961349110755,0,MLP
+1369582,2023-09-13,Jamaica Tallawahs,Guyana Amazon Warriors,Guyana Amazon Warriors,0.4226752060259516,0,MLP
+1369583,2023-09-14,Guyana Amazon Warriors,St Lucia Kings,St Lucia Kings,0.515145470280349,0,MLP
+1369584,2023-09-16,Jamaica Tallawahs,St Kitts and Nevis Patriots,Jamaica Tallawahs,0.3858324269357822,1,MLP
+1369585,2023-09-16,Trinbago Knight Riders,Guyana Amazon Warriors,Guyana Amazon Warriors,0.21412328199656555,0,MLP
+1369586,2023-09-17,Jamaica Tallawahs,St Lucia Kings,Jamaica Tallawahs,0.4656169234943573,1,MLP
+1369587,2023-09-17,Guyana Amazon Warriors,Barbados Royals,Guyana Amazon Warriors,0.4427089034900746,1,MLP
+1369588,2023-09-19,St Lucia Kings,Jamaica Tallawahs,Jamaica Tallawahs,0.610367987186337,0,MLP
+1369589,2023-09-20,Guyana Amazon Warriors,Trinbago Knight Riders,Trinbago Knight Riders,0.611988502670143,0,MLP
+1369590,2023-09-22,Guyana Amazon Warriors,Jamaica Tallawahs,Guyana Amazon Warriors,0.6171667266649108,1,MLP
+1369591,2023-09-24,Trinbago Knight Riders,Guyana Amazon Warriors,Guyana Amazon Warriors,0.21429002086854876,0,MLP
+1428678,2024-08-29,Antigua and Barbuda Falcons,St Kitts and Nevis Patriots,St Kitts and Nevis Patriots,0.15896994915550658,0,MLP
+1428679,2024-08-30,Antigua and Barbuda Falcons,Guyana Amazon Warriors,Guyana Amazon Warriors,0.597207234659137,0,MLP
+1428680,2024-08-31,Trinbago Knight Riders,St Kitts and Nevis Patriots,Trinbago Knight Riders,0.35708539735781886,1,MLP
+1428681,2024-09-01,Antigua and Barbuda Falcons,Barbados Royals,Barbados Royals,0.21756206318370708,0,MLP
+1428682,2024-09-01,St Kitts and Nevis Patriots,St Lucia Kings,St Lucia Kings,0.30067564821110926,0,MLP
+1428683,2024-09-03,Antigua and Barbuda Falcons,St Lucia Kings,St Lucia Kings,0.2675213025187896,0,MLP
+1428684,2024-09-04,Guyana Amazon Warriors,St Kitts and Nevis Patriots,Guyana Amazon Warriors,0.7410024660818763,1,MLP
+1428685,2024-09-05,Antigua and Barbuda Falcons,Trinbago Knight Riders,Antigua and Barbuda Falcons,0.4239960882339537,1,MLP
+1428686,2024-09-06,St Kitts and Nevis Patriots,Barbados Royals,Barbados Royals,0.15906197964169133,0,MLP
+1428687,2024-09-07,St Lucia Kings,Guyana Amazon Warriors,Guyana Amazon Warriors,0.41050415337350077,0,MLP
+1428688,2024-09-08,St Kitts and Nevis Patriots,Antigua and Barbuda Falcons,Antigua and Barbuda Falcons,0.483178163821029,0,MLP
+1428689,2024-09-10,St Lucia Kings,Trinbago Knight Riders,Trinbago Knight Riders,0.39183017199898873,0,MLP
+1428690,2024-09-11,Antigua and Barbuda Falcons,Barbados Royals,Barbados Royals,0.38823481167653534,0,MLP
+1428691,2024-09-12,St Kitts and Nevis Patriots,St Lucia Kings,St Lucia Kings,0.3995354125359489,0,MLP
+1428692,2024-09-13,Barbados Royals,Trinbago Knight Riders,Trinbago Knight Riders,0.6239925737070261,0,MLP
+1428693,2024-09-14,Barbados Royals,Guyana Amazon Warriors,Barbados Royals,0.4869614655366267,1,MLP
+1428694,2024-09-15,St Lucia Kings,Antigua and Barbuda Falcons,St Lucia Kings,0.47572396973785125,1,MLP
+1428695,2024-09-17,St Kitts and Nevis Patriots,Barbados Royals,Barbados Royals,0.24273317381457865,0,MLP
+1428696,2024-09-18,Guyana Amazon Warriors,Trinbago Knight Riders,Trinbago Knight Riders,0.18352527197723525,0,MLP
+1428697,2024-09-19,Trinbago Knight Riders,Antigua and Barbuda Falcons,Antigua and Barbuda Falcons,0.6016333762591876,0,MLP
+1428698,2024-09-20,Guyana Amazon Warriors,St Kitts and Nevis Patriots,Guyana Amazon Warriors,0.40406082704324187,1,MLP
+1428699,2024-09-21,Barbados Royals,St Lucia Kings,St Lucia Kings,0.38028196326851127,0,MLP
+1428700,2024-09-21,Guyana Amazon Warriors,Antigua and Barbuda Falcons,Guyana Amazon Warriors,0.5910828304306158,1,MLP
+1428701,2024-09-22,St Lucia Kings,Barbados Royals,St Lucia Kings,0.544234695947365,1,MLP
+1428702,2024-09-22,St Kitts and Nevis Patriots,Trinbago Knight Riders,Trinbago Knight Riders,0.28438360818538844,0,MLP
+1428703,2024-09-24,St Lucia Kings,Trinbago Knight Riders,St Lucia Kings,0.1981472667007948,1,MLP
+1428704,2024-09-25,Guyana Amazon Warriors,Barbados Royals,Guyana Amazon Warriors,0.47667965390745864,1,MLP
+1428705,2024-09-27,Trinbago Knight Riders,Barbados Royals,Trinbago Knight Riders,0.7676501785501849,1,MLP
+1428706,2024-09-28,Guyana Amazon Warriors,St Lucia Kings,Guyana Amazon Warriors,0.6487915591271457,1,MLP
+1428707,2024-09-29,Trinbago Knight Riders,Guyana Amazon Warriors,Trinbago Knight Riders,0.4874728163552085,1,MLP
+1428708,2024-10-01,Trinbago Knight Riders,Barbados Royals,Barbados Royals,0.5860689131590097,0,MLP
+1428709,2024-10-02,St Lucia Kings,Guyana Amazon Warriors,St Lucia Kings,0.3300287967969232,1,MLP
+1428710,2024-10-04,Barbados Royals,Guyana Amazon Warriors,Guyana Amazon Warriors,0.3994151773156221,0,MLP
+1428711,2024-10-06,Guyana Amazon Warriors,St Lucia Kings,St Lucia Kings,0.44492291868622247,0,MLP
+1477972,2025-08-14,Antigua and Barbuda Falcons,St Kitts and Nevis Patriots,St Kitts and Nevis Patriots,0.48102738662577854,0,MLP
+1477973,2025-08-15,St Kitts and Nevis Patriots,Guyana Amazon Warriors,Guyana Amazon Warriors,0.644902083042567,0,MLP
+1477974,2025-08-16,Barbados Royals,Antigua and Barbuda Falcons,Antigua and Barbuda Falcons,0.420249536641431,0,MLP
+1477975,2025-08-17,Trinbago Knight Riders,St Kitts and Nevis Patriots,Trinbago Knight Riders,0.2671766694861715,1,MLP
+1477977,2025-08-19,St Lucia Kings,St Kitts and Nevis Patriots,St Lucia Kings,0.13677712243876244,1,MLP
+1477978,2025-08-20,Antigua and Barbuda Falcons,Trinbago Knight Riders,Antigua and Barbuda Falcons,0.13177821170159598,1,MLP
+1477979,2025-08-21,St Kitts and Nevis Patriots,Barbados Royals,St Kitts and Nevis Patriots,0.5650583937917226,1,MLP
+1477980,2025-08-22,Guyana Amazon Warriors,Antigua and Barbuda Falcons,Guyana Amazon Warriors,0.42012034189687586,1,MLP
+1477981,2025-08-23,Trinbago Knight Riders,St Lucia Kings,Trinbago Knight Riders,0.26930646510252126,1,MLP
+1477982,2025-08-24,St Kitts and Nevis Patriots,Antigua and Barbuda Falcons,Antigua and Barbuda Falcons,0.3575445164065372,0,MLP
+1477984,2025-08-26,Guyana Amazon Warriors,St Lucia Kings,St Lucia Kings,0.5263051794463054,0,MLP
+1477985,2025-08-27,Antigua and Barbuda Falcons,Trinbago Knight Riders,Trinbago Knight Riders,0.16856242688864634,0,MLP
+1477986,2025-08-28,St Kitts and Nevis Patriots,St Lucia Kings,St Lucia Kings,0.28561459263446265,0,MLP
+1477987,2025-08-29,Barbados Royals,Trinbago Knight Riders,Trinbago Knight Riders,0.09808666199222955,0,MLP
+1477988,2025-08-30,Guyana Amazon Warriors,Trinbago Knight Riders,Trinbago Knight Riders,0.116445776738943,0,MLP
+1477989,2025-08-31,Antigua and Barbuda Falcons,St Lucia Kings,St Lucia Kings,0.42460341818940456,0,MLP
+1477990,2025-09-01,Trinbago Knight Riders,St Kitts and Nevis Patriots,Trinbago Knight Riders,0.5742884464748578,1,MLP
+1477991,2025-09-03,Trinbago Knight Riders,St Lucia Kings,St Lucia Kings,0.4135614026782279,0,MLP
+1477992,2025-09-04,Barbados Royals,Guyana Amazon Warriors,Guyana Amazon Warriors,0.4003377376163682,0,MLP
+1477993,2025-09-05,Barbados Royals,Antigua and Barbuda Falcons,Antigua and Barbuda Falcons,0.2360300471569582,0,MLP
+1477994,2025-09-06,Trinbago Knight Riders,Guyana Amazon Warriors,Guyana Amazon Warriors,0.4175790099606612,0,MLP
+1477995,2025-09-07,Barbados Royals,St Lucia Kings,Barbados Royals,0.4541567340642988,1,MLP
+1477996,2025-09-07,St Kitts and Nevis Patriots,Guyana Amazon Warriors,St Kitts and Nevis Patriots,0.4023705714571486,1,MLP
+1477997,2025-09-10,Guyana Amazon Warriors,Antigua and Barbuda Falcons,Antigua and Barbuda Falcons,0.3585296814621737,0,MLP
+1477998,2025-09-11,St Kitts and Nevis Patriots,Barbados Royals,St Kitts and Nevis Patriots,0.5835377073851906,1,MLP
+1477999,2025-09-12,Trinbago Knight Riders,Barbados Royals,Barbados Royals,0.5469311648476323,0,MLP
+1478000,2025-09-13,St Lucia Kings,Guyana Amazon Warriors,Guyana Amazon Warriors,0.3947188621988208,0,MLP
+1478001,2025-09-14,Guyana Amazon Warriors,Barbados Royals,Guyana Amazon Warriors,0.9006724478231999,1,MLP
+1478002,2025-09-16,Antigua and Barbuda Falcons,Trinbago Knight Riders,Trinbago Knight Riders,0.4287063811286875,0,MLP
+1478003,2025-09-17,Guyana Amazon Warriors,St Lucia Kings,Guyana Amazon Warriors,0.43417969171909476,1,MLP
+1478004,2025-09-19,Trinbago Knight Riders,St Lucia Kings,Trinbago Knight Riders,0.5549406946726874,1,MLP
+1478005,2025-09-21,Guyana Amazon Warriors,Trinbago Knight Riders,Trinbago Knight Riders,0.3888076429941213,0,MLP
