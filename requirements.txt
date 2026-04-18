@@ -1,0 +1,40 @@
+# ==========================================================================
+# COMP6940 CPL Win Prediction — Python dependency pins
+# ==========================================================================
+# Python interpreter: 3.11.x
+#
+# To reproduce the environment exactly:
+#     python -m venv .venv
+#     .venv/Scripts/activate  (Windows)  |  source .venv/bin/activate  (POSIX)
+#     pip install -r requirements.txt
+#
+# Pins reflect the versions actually used to generate the results reported
+# in the final paper. Loosening the pins is acceptable for pandas, numpy,
+# and scikit-learn but may cause small numerical drifts in XGBoost/LightGBM.
+# ==========================================================================
+
+# --- Core numerical stack ---------------------------------------------------
+numpy==2.3.0
+pandas==3.0.1
+scipy==1.17.0
+
+# --- Classical ML -----------------------------------------------------------
+scikit-learn==1.8.0
+xgboost==3.2.0
+lightgbm==4.6.0
+
+# --- Deep learning (LSTM in Part 2) -----------------------------------------
+# torch is large; install the CPU-only wheel unless you have CUDA.
+torch>=2.3.0
+
+# --- Explainability ---------------------------------------------------------
+shap==0.50.0
+
+# --- Visualisation ----------------------------------------------------------
+matplotlib==3.10.8
+seaborn==0.13.2
+
+# --- Jupyter ---------------------------------------------------------------
+jupyter
+ipykernel
+ipywidgets
